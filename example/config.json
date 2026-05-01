@@ -1,0 +1,30 @@
+{
+    "name": "SampSharp Example",
+    "max_players": 50,
+    "language": "en",
+    "announce": false,
+    "gamemode": "MyMode",
+    "sampsharp": {
+        "directory": "gamemode/MyMode",
+        "assembly": "MyMode"
+    },
+    "pawn": {
+        "main_scripts": ["empty 0"],
+        "side_scripts": [],
+        "legacy_plugins": []
+    },
+    "network": {
+        "port": 7777,
+        "public_addr": "",
+        "bind": ""
+    },
+    "rcon": {
+        "enable": false,
+        "password": ""
+    },
+    "logging": {
+        "enable": true,
+        "file": "log.txt",
+        "use_timestamp": true
+    }
+}
